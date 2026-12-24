@@ -1,16 +1,16 @@
 # Corridor-Cleaning-Bot
 A remote controlled arduino based rover bot which has a provision to clean corridors and surfaces
-# 🧹 Corridor Cleaning Bot
+# Corridor Cleaning Bot
 
 A Bluetooth-controlled Arduino robot that cleans corridor floors with a trailing scrub pad and stops when it detects an obstacle.
 
-## ✨ Features
+## Features
 - Phone control over Bluetooth (HC-05)
 - Automatic stop when an object is ahead
 - Servo-mounted ultrasonic sensor that looks right and left
 - Scrub pad with an absorbent cloth underneath
 
-## ⚙️ How It Works
+## How It Works
 1. On power-up, the bot starts moving forward.
 2. The ultrasonic sensor keeps measuring the distance ahead.
 3. If an object is closer than 25 cm, the bot stops, looks both ways and waits.
@@ -25,7 +25,7 @@ A Bluetooth-controlled Arduino robot that cleans corridor floors with a trailing
 | R | Right |
 | S | Stop |
 
-## 🧠 Code Explained
+## Code Explained
 | Part | What it does |
 |---|---|
 | `setup()` | Sets up the pins, Bluetooth and servo |
@@ -36,7 +36,7 @@ A Bluetooth-controlled Arduino robot that cleans corridor floors with a trailing
 
 The code is in [`cleaning_bot.ino`](cleaning_bot.ino).
 
-## 🧩 Components
+## Components
 | Component | Quantity |
 |---|---|
 | Arduino Uno | 1 |
@@ -53,7 +53,7 @@ The code is in [`cleaning_bot.ino`](cleaning_bot.ino).
 | Absorbent cloth | 1 |
 | Ice-cream sticks and jumper wires | As needed |
 
-## 🔌 Connections
+## Connections
 | Module pin | Connects to |
 |---|---|
 | L298N IN1, IN2, IN3, IN4 | D5, D6, D9, D10 |
@@ -65,7 +65,7 @@ The code is in [`cleaning_bot.ino`](cleaning_bot.ino).
 
 Keep the ENA and ENB jumpers on.
 
-## 🔋 Energy Consumption (Estimated)
+## Energy Consumption (Estimated)
 Assumes 2200 mAh cells in series (11.1 V) and about 0.74 A while moving.
 
 | Quantity | Value |
